@@ -60,4 +60,4 @@ Matter.js is loaded from a CDN, so an internet connection is needed the first ti
 
 ## Background
 
-Built for the Graphics Programming module of my BSc Computer Science (University of London).
+Built for the Graphics Programming module of my BSc Computer Science.
